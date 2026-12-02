@@ -1,0 +1,107 @@
+REALM OF NATURE · 资源与授权
+
+运行文件为 index.html。以下素材均已内嵌，普通运行不访问外部素材服务器。
+
+渲染框架
+Three.js r160 (0.160.0)，three.js authors，MIT 许可。完整许可文本位于 HTML 中库代码之前。
+项目主页 https://threejs.org/
+发行文件 https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js
+许可证 https://cdn.jsdelivr.net/npm/three@0.160.0/LICENSE
+
+地表材质
+以下三张 Poly Haven 的 1K 漫反射纹理以 CC0 发布。项目将其转码为 WebP，并在着色器内混合、重复采样与调色。
+Leafy Grass — Charlotte Baglioni
+https://polyhaven.com/a/leafy_grass
+Forest Ground 04 — Rob Tuytel，Rico Cilliers
+https://polyhaven.com/a/forest_ground_04
+Mossy Rock — Rob Tuytel
+https://polyhaven.com/a/mossy_rock
+Poly Haven 许可 https://polyhaven.com/license
+
+项目专用美术
+山谷全景及两株远景针叶树透明纹理由 OpenAI ImageGen 为本项目生成。全景经山脊追踪后分别用于山体材质与天空。远树纹理用于实例化交叉面片。
+全部动物网格、关节动画、可探索地形、岩石、树干枝条、其余植物纹理、风场、湖面与粒子效果由本项目代码生成。界面图标为内联矢量图形，文字使用浏览器本机字体。
+
+REALM OF NATURE · 声音资源与授权
+
+以下现场录音均已嵌入 HTML，可离线播放。各录音经节选、声道合并、音量调整、淡入淡出及 24 kHz IMA ADPCM 编码。采用 CC BY-SA 的节选继续使用原录音的相同许可。
+
+每条依次为录音名称、作者、许可、来源和使用时段。
+
+赤狐 · 录音 Aubrey John Williams，© The British Library Board（馆藏号 W1CDR0001529 BD12）
+CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Red_Fox_(Vulpes_vulpes)_(W1CDR0001529_BD12).ogg
+片段起点 2.03 秒，时长 4.40 秒。
+
+金雕 · Bubulcus
+CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
+https://commons.wikimedia.org/wiki/File:Golden_eagle.ogg
+片段起点 0.00 秒，时长 3.83 秒。
+
+马鹿 · pevel65 (pevel65)
+CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+https://www.inaturalist.org/observations/402843933
+片段起点 0.06 秒，时长 5.50 秒。
+
+欧洲林蛙 · Ash David (corehope)
+CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+https://www.inaturalist.org/observations/199938622
+片段起点 33.20 秒，时长 3.70 秒。
+
+绿头鸭 · Jonathon Jongsma（XC62258）
+CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_-_Mallard_-_XC62258.ogg
+片段起点 0.00 秒，时长 3.47 秒。
+
+大斑啄木鸟击木声 · T. Voekler
+CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:Great_Spotted_Woodpecker_drum.ogg
+片段起点 0.00 秒，时长 5.65 秒。
+
+树麻雀 · Bartosz (bartosz43)
+CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+https://www.inaturalist.org/observations/391399357
+片段起点 6.74 秒，时长 3.50 秒。
+
+欧亚红松鼠 · Jeremy Barker (jeremybarker)
+CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+https://www.inaturalist.org/observations/133805354
+片段起点 9.20 秒，时长 3.60 秒。
+
+溪水 · U.S. National Park Service
+Public Domain https://www.nps.gov/subjects/sound/gallery.htm
+https://www.nps.gov/subjects/sound/sounds-stream.htm
+片段起点 0.00 秒，时长 5.07 秒。
+
+蟋蟀声 · U.S. National Park Service
+Public Domain https://www.nps.gov/subjects/sound/gallery.htm
+https://www.nps.gov/subjects/sound/sounds-crickets.htm
+片段起点 3.00 秒，时长 11.00 秒。
+
+雨声 · U.S. National Park Service
+Public Domain https://www.nps.gov/subjects/sound/gallery.htm
+https://www.nps.gov/subjects/sound/sounds-rain.htm
+片段起点 0.00 秒，时长 4.96 秒。
+
+雷声 · U.S. National Park Service
+Public Domain https://www.nps.gov/subjects/sound/gallery.htm
+https://www.nps.gov/subjects/sound/sounds-thunder.htm
+片段起点 3.71 秒，时长 7.50 秒。
+
+晨间鸟群 · Bryce Canyon National Park / U.S. National Park Service
+Public Domain https://www.nps.gov/subjects/sound/gallery.htm
+https://www.nps.gov/subjects/sound/sounds-dawnchorus_bryce.htm
+片段起点 0.00 秒，时长 10.06 秒。
+
+野猪 · Anne Parsons (truthseqr)
+CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+https://www.inaturalist.org/observations/118517713
+片段起点 37.73 秒，时长 3.80 秒。
+
+西方蜜蜂 · xianning (xianning)
+CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+https://www.inaturalist.org/observations/76218101
+片段起点 1.03 秒，时长 2.30 秒。
+
+林风和树叶摩擦使用程序噪声与动态滤波。瀑布声叠加溪流实录与宽频噪声，随镜头位置调节音量和方位。雪兔、蝴蝶与鱼的试听采用各自栖息地环境声。晨间鸟群、溪水、雨、雷及蟋蟀为美国国家公园的独立录音。不同录音组合成虚构的高山森林声景。
+
